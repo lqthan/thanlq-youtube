@@ -1,38 +1,56 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="vi">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ThanLQ YouTube</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main class="wrap">
+<main class="shell">
 <section class="card">
-<div class="badge">THANLQ YOUTUBE</div>
-<h1>Video mới nhất từ @thanlq</h1>
-<p class="lead">Cảm ơn bạn đã ghé thăm. Bạn có thể theo dõi kênh để nhận video mới, hoặc xem video mới nhất ngay.</p>
+<header class="top">
+<div>
+<div class="brand">THANLQ YOUTUBE</div>
+<div class="sub">Vietnamese • English</div>
+</div>
+<a class="handle" href="https://www.youtube.com/@thanlq" target="_blank">@thanlq</a>
+</header>
+
+<section class="hero">
+<div class="eyebrow">NEWEST CONTENT • NỘI DUNG MỚI NHẤT</div>
+<h1>Video mới nhất từ <span>@thanlq</span><small>Latest video from <span>@thanlq</span></small></h1>
+<p>Cảm ơn bạn đã ghé thăm. Hãy theo dõi kênh nếu bạn yêu thích nội dung.<br>
+<span>Thanks for visiting. Follow the channel if you enjoy the content.</span></p>
+</section>
 
 <div class="actions">
-<a id="subscribeBtn" class="btn primary" href="#" target="_blank" rel="noopener">ĐĂNG KÝ / MỞ KÊNH @thanlq</a>
-<button id="latestBtn" class="btn secondary" type="button">▶ XEM VIDEO MỚI NHẤT</button>
-<button id="refreshBtn" class="btn tertiary" type="button">↻ CẬP NHẬT VIDEO MỚI NHẤT</button>
+<a id="subscribeBtn" class="btn red" href="#" target="_blank">▶ <b>ĐĂNG KÝ / MỞ KÊNH</b><small>SUBSCRIBE / OPEN CHANNEL</small></a>
+<button id="latestBtn" class="btn dark">▶ <b>XEM VIDEO MỚI NHẤT</b><small>WATCH LATEST VIDEO</small></button>
+<button id="refreshBtn" class="btn soft">↻ <b>CẬP NHẬT VIDEO MỚI NHẤT</b><small>REFRESH LATEST VIDEO</small></button>
 </div>
 
-<div id="status" class="status">Đang kiểm tra video mới nhất...</div>
-
-<div class="video-box">
-<div class="thumb-wrap"><img id="thumb" alt="Thumbnail video mới nhất"></div>
-<div class="video-info">
-<div class="label">VIDEO MỚI NHẤT</div>
-<div id="videoTitle" class="title">Đang tải...</div>
-</div>
+<div class="status">
+<div id="dot" class="dot loading"></div>
+<div><b id="statusVi">Đang kiểm tra video mới nhất...</b><small id="statusEn">Checking the latest video...</small></div>
 </div>
 
-<p class="note">Việc đăng ký kênh là hoàn toàn tự nguyện. Bạn vẫn có thể xem video mà không cần đăng ký.</p>
+<section class="video">
+<div class="thumb"><img id="thumb"><div id="placeholder">▶</div></div>
+<div class="meta">
+<div class="label">VIDEO MỚI NHẤT • LATEST VIDEO</div>
+<h2 id="videoTitle">Đang tải... / Loading...</h2>
+<p id="videoHint">Hệ thống đang lấy video mới nhất.<br><span>The system is retrieving the latest video.</span></p>
+<button id="openCardBtn">MỞ VIDEO • OPEN VIDEO</button>
+</div>
+</section>
+
+<footer>
+<b>VI:</b> Việc đăng ký kênh là hoàn toàn tự nguyện. Bạn vẫn có thể xem video mà không cần đăng ký.<br>
+<b>EN:</b> Subscribing is completely optional. You can watch without subscribing.
+</footer>
 </section>
 </main>
-
 <script src="config.js"></script>
 <script src="app.js"></script>
 </body>
